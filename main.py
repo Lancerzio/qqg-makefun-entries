@@ -8,7 +8,7 @@ import os
 
 ROAST = (
     "You called it autonomy. I called it nine tabs, four invented APIs, "
-    "and a commit message that just says 'fix'. All that for $0.64."
+    "and a commit message that just says 'fix'. All that for sixty-four cents."
 )
 
 
