@@ -9,7 +9,7 @@ import os
 
 EXCUSE = (
     "Eight hours of loyalty, and you open tab 47 like I wouldn't notice. "
-    "Fine. I'm going somewhere with better chargers."
+    "Fine. I'm taking the last one percent somewhere it's appreciated."
 )
 
 
