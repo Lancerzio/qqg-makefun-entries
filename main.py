@@ -8,7 +8,7 @@ import os
 
 HOROSCOPE = (
     "Mercury retrograde in your gas fees: you'll pay $40 to move $12, "
-    "then call it 'early.'"
+    "then call it 'conviction.'"
 )
 
 
