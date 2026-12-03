@@ -9,7 +9,8 @@ import os
 
 REVIEW = (
     "One star. My bed has a laptop on it, my sunbeam has a desk on it, "
-    "and the mouse is fake. Refund me in tuna."
+    "and the mouse is fake. I was promised nine lives, not nine meetings. "
+    "Refund me in tuna."
 )
 
 
